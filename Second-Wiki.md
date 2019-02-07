@@ -1,5 +1,5 @@
 Concepts. -
-
+> 31 01 2019
 * Imposes structure:
 
 A structural theorist would say that an organizational hierarchy, or chain of command, is a structure of imposed roles and norms. This structure, in turn, helps to determine the authority and influence patterns among the members of the organization.
