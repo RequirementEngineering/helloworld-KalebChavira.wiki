@@ -30,6 +30,15 @@ Group of events that happen in a particular order, one following the other, and 
 ***
 > 07/02/2019
 
-* 
+* CEO:
 
+* FCO:
+
+* CIO:
+
+* CTO:
+
+* CMO:
+
+***
 * (i´m looking other things...)
