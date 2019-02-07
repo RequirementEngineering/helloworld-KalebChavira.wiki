@@ -25,4 +25,11 @@ Group of events that happen in a particular order, one following the other, and 
 * PIB:
 
 * GDP:
+
+
+***
+> 07/02/2019
+
+* 
+
 * (i´m looking other things...)
